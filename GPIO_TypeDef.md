@@ -124,8 +124,8 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 
 7.2.4 Port output data register(GPIOx_ODR) (x=A..G)
 
-    * Address offset: 0x0C
-    * Reset value: 0x0000 0000(출력은 모두  LOW가 기본값)
+   * Address offset: 0x0C
+   * Reset value: 0x0000 0000(출력은 모두  LOW가 기본값)
 
 ![Port output data register](https://DL.dropbox.com/s/7qtfytetdi07d6z/Port%20output%20data%20register.JPG?dl=0)
 
