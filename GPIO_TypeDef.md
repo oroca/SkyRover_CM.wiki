@@ -46,9 +46,9 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 
 ![GPIO register map and reset values](https://DL.dropbox.com/s/rse12riri5sgpws/GPIO%20register%20map%20and%20reset%20values.JPG?dl=0)
 
-7.2 GPIO 레지스터 
+### 7.2 GPIO 레지스터 
    
-7.2.1 Port configuration register low(GPIOx_CRL)(x=A...G)
+#### 7.2.1 Port configuration register low(GPIOx_CRL)(x=A...G)
    * Address offset : 0x00
    * Reset value : 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
 
@@ -78,7 +78,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |11: Output mode, max speed 50 MHz|
 
 
-7.2.2 Port configuration register high (GPIOx_CRH) (x=A..G)
+#### 7.2.2 Port configuration register high (GPIOx_CRH) (x=A..G)
    * Address offset: 0x04
    * Reset value: 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
 
@@ -107,7 +107,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |10: Output mode, max speed 2 MHz.|
 |                  |11: Output mode, max speed 50 MHz|
 
-7.2.3 Port input data register (GPIOx_IDR) (x=A..G)
+#### 7.2.3 Port input data register (GPIOx_IDR) (x=A..G)
    * Address offset: 0x08h
    * Reset value: 0x0000 XXXX
 
@@ -122,7 +122,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |They contain the input value of the corresponding I/O port.|
 |                  |GPIO에 High(3.3V)가 들어요면 1로 Low(GND)가 들어오면 0이 들어있다. |
 
-7.2.4 Port output data register(GPIOx_ODR) (x=A..G)
+#### 7.2.4 Port output data register(GPIOx_ODR) (x=A..G)
 
    * Address offset: 0x0C
    * Reset value: 0x0000 0000(출력은 모두  LOW가 기본값)
@@ -139,7 +139,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |to the GPIOx_BSRR register (x = A .. E).|
 |                  |??????????????????????????????????????????????????? |
 
-7.2.5 Port bit set/reset register(GPIOx_BSRR) (x=A..G)
+#### 7.2.5 Port bit set/reset register(GPIOx_BSRR) (x=A..G)
    * Address offset: 0x10
    * Reset value: 0x0000 0000 (ODR의 값을 따른다)
 
@@ -163,7 +163,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |1: Set the corresponding ODRx bit|
 |                  | ODRx bit을 셋한다. (High로 바꾼다) |
 
-7.2.6 Port bit reset register(GPIOx_BRR) (x=A..G)
+#### 7.2.6 Port bit reset register(GPIOx_BRR) (x=A..G)
    * Address offset: 0x14
    * Reset value: 0x0000 0000
 
@@ -180,7 +180,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |1: Reset the corresponding ODRx bit|
 |                  |ODRx bit을 리셋한다. (low로 바꾼다)|
 
-7.2.7 Port configuration lock register (GPIOx_LCKR) (x=A..G)
+#### 7.2.7 Port configuration lock register (GPIOx_LCKR) (x=A..G)
    * This register is used to lock the configuration of the port bits when a correct write sequence
 is applied to bit 16 (LCKK). The value of bits [15:0] is used to lock the configuration of the
 GPIO. During the write sequence, the value of LCKR[15:0] must not change. When the
