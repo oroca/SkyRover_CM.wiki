@@ -82,7 +82,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
    * Address offset: 0x04
    * Reset value: 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
 
-![Port input data register](https:/DL.dropbox.com/s/97a97hla4e2qbdf/Port%20configuration%20register%20high.JPG?dl=0)
+![Port input data register high](https://DL.dropbox.com/s/97a97hla4e2qbdf/Port%20configuration%20register%20high.JPG?dl=0)
 
 |  |  |
 |------------------|------------------------------------------------------|
