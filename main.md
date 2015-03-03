@@ -14,6 +14,9 @@
 
     //-- 시스템 초기화 
     systemInit();
+***
+[[void systemInit(void)]]
+***
 
 
     #ifdef USE_LAME_PRINTF
