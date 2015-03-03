@@ -44,5 +44,7 @@ effect on the bit value.
 toggle (t) Software can only toggle this bit by writing ‘1’. Writing ‘0’ has no effect.
 Reserved (Res.) Reserved bit, must be kept at reset value.
 
+![GPIO register map and reset values](https://DL.dropbox.com/s/rse12riri5sgpws/GPIO%20register%20map%20and%20reset%20values.JPG?dl=0)
+
 7.2 GPIO 레지스터 
    
