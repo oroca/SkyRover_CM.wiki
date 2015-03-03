@@ -55,6 +55,14 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 ![Port configuration register low](https://DL.dropbox.com/s/3qjuhxx2dx95o71/Port%20configuretion%20register%20low.JPG?dl=0)
 
 |  |  |
-|---|:---:|
-| | |
-
+|------------------|:---:|
+|bits 31:30,27:26, | |
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
