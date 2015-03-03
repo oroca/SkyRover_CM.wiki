@@ -1,5 +1,3 @@
-#### 7.2.1 Port configuration register low(GPIOx_CRL)(x=A...G)
-
     typedef struct
     {
       __IO uint32_t CRL;
