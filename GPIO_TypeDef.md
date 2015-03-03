@@ -163,4 +163,54 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |1: Set the corresponding ODRx bit|
 |                  | ODRx bit을 셋한다. (High로 바꾼다) |
 
+7.2.6 Port bit reset register(GPIOx_BRR) (x=A..G)
+   * Address offset: 0x14
+   * Reset value: 0x0000 0000
 
+[https://DL.dropbox.com/s/is7imknffye7osi/Port%20bit%20reset%20register.JPG?dl=0](Port bit reset register)
+
+|  |  |
+|------------------|------------------------------------------------------|
+|bits 31:16        |Reserved|
+|Bits 15:0         |BRy: Port x Reset bit y (y= 0 .. 15)|
+|                  |These bits are write-only and can be accessed in Word mode only.  |
+|                  |쓰기만 가능한 레지스터 bit 별로 읽는건 불가능하고 통째로 읽고 써야 한다. |
+|                  |0: No action on the corresponding ODRx bit|
+|                  |ODRx bit을 따른다.|
+|                  |1: Reset the corresponding ODRx bit|
+|                  |ODRx bit을 리셋한다. (low로 바꾼다)|
+
+7.2.7 Port configuration lock register (GPIOx_LCKR) (x=A..G)
+   * This register is used to lock the configuration of the port bits when a correct write sequence
+is applied to bit 16 (LCKK). The value of bits [15:0] is used to lock the configuration of the
+GPIO. During the write sequence, the value of LCKR[15:0] must not change. When the
+LOCK sequence has been applied on a port bit it is no longer possible to modify the value of
+the port bit until the next reset.
+   * Each lock bit freezes the corresponding 4 bits of the control register (CRL, CRH)
+
+   * Address offset: 0x18
+   * Reset value: 0x0000 0000
+
+![Port configuration lock register ](https://DL.dropbox.com/s/rnnorag5d9yzop9/Port%20configuration%20lock%20register.JPG?dl=0)
+
+|  |  |
+|------------------|------------------------------------------------------|
+|bits 31:17        |Reserved |
+|bits 16           |LCKK[16]: Lock key |
+|                  |This bit can be read anytime. It can only be modified using the Lock Key Writing Sequence. |
+|                  |0: Port configuration lock key not active|
+|                  |1: Port configuration lock key active. |
+|                  |GPIOx_LCKR register is locked until an MCU reset occurs  |
+|                  |LOCK key writing sequence: |
+|                  |Write 1 |
+|                  |Write 0 |
+|                  |Write 1 |
+|                  |Read 0|
+|                  |Read 1 (this read is optional but confirms that the lock is active)|
+|                  |Note: During the LOCK Key Writing sequence, the value of LCK[15:0] must not change|
+|                  |       Any error in the lock sequence will abort the lock.|
+|Bits 15:0         |0 LCKy: Port x Lock bit y (y= 0 .. 15)|
+|                  |These bits are read write but can only be written when the LCKK bit is 0.  |
+|                  |LCKK bit가 0일때만 읽고 쓸수 있다.  |
+|                  |0: Port configuration not locked |
+|                  |1: Port configuration locked.|
