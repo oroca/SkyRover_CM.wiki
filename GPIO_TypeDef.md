@@ -60,15 +60,19 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |22:23,19:18,15:14,|These bits are written by software to configure the corresponding I/O port|
 |11:10,7:6,3:2     |Refer to Table 16: Port bit configuration table on page 101.|
 |                  |In input mode (MODE[1:0]=00):|
-|                  |            |
-|                  |            |
-|                  |            |
-|                  |            |
-|                  |            |
-|                  |            |
-|                  |            |
-|||
-|||
-|||
-|||
-|||
+|                  |00: Analog mode           |
+|                  |01: Floating input (reset state)            |
+|                  |10: Input with pull-up / pull-down            |
+|                  |11: Reserved            |
+|                  |In output mode (MODE[1:0] > 00):            |
+|                  |00: General purpose output push-pull            |
+|                  |01: General purpose output Open-drain            |
+|                  |10: Alternate function output Push-pull|
+|                  |11: Alternate function output Open-drain|
+|Bits 29:28, 25:24,|MODEy[1:0]: Port x mode bits (y= 0 .. 7)|
+|21:20, 17:16, 13:12,|These bits are written by software to configure the corresponding I/O port.|
+|9:8, 5:4, 1:0,|Refer to Table 16: Port bit configuration table on page 101|
+|                  |00: Input mode (reset state)|
+|                  |01: Output mode, max speed 10 MHz|
+|                  |10: Output mode, max speed 2 MHz.|
+|                  |11: Output mode, max speed 50 MHz|
