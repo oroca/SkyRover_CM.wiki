@@ -3,6 +3,11 @@
         struct {
             GPIO_TypeDef *gpio;
             gpio_config_t cfg;
+
+***
+        [[GPIO_TypeDef]]
+        [[gpio_config_t]]
+***
         } gpio_setup[] = {
             {
                 .gpio = LED0_GPIO,
