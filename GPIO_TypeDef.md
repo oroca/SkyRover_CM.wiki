@@ -49,8 +49,8 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 7.2 GPIO 레지스터 
    
 7.2.1 Port configuration register low(GPIOx_CRL)(x=A...G)
-     Address offset : 0x00
-     Reset value : 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
+   * Address offset : 0x00
+   * Reset value : 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
 
 ![Port configuration register low](https://DL.dropbox.com/s/3qjuhxx2dx95o71/Port%20configuretion%20register%20low.JPG?dl=0)
 
@@ -76,3 +76,8 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |01: Output mode, max speed 10 MHz|
 |                  |10: Output mode, max speed 2 MHz.|
 |                  |11: Output mode, max speed 50 MHz|
+
+
+7.2.2 Port configuration register high (GPIOx_CRH) (x=A..G)
+   * Address offset: 0x04
+   * Reset value: 0x4444 4444
