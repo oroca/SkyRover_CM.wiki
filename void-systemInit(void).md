@@ -5,8 +5,9 @@
             gpio_config_t cfg;
 
 ***
-        [[GPIO_TypeDef]]
-        [[gpio_config_t]]
+[[GPIO_TypeDef]]
+
+[[gpio_config_t]]
 ***
         } gpio_setup[] = {
             {
