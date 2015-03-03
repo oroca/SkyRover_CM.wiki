@@ -8,7 +8,7 @@
 
 [[drv_adc_config_t]]
 
-[[serialPort_t*]]
+[[serialPort_t]]
 
 ***
 
