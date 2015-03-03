@@ -1,6 +1,5 @@
  uint8_t i;
-
-    [[drv_pwm_config_t]] pwm_params;
+    [[drv_pwm_config_t]]  pwm_params;
     drv_adc_config_t adc_params;
     serialPort_t* loopbackPort = NULL;
 
