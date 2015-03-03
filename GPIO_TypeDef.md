@@ -9,5 +9,5 @@
       __IO uint32_t LCKR;
     } GPIO_TypeDef;
 
-[[참고자료]] 
+[[참고자료]]  stm32F100XX reference_manual
 GPIO 
