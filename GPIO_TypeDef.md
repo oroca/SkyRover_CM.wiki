@@ -9,7 +9,7 @@
       __IO uint32_t LCKR;
     } GPIO_TypeDef;
 
-[[참고자료]]  stm32F100XX reference_manual
+[[참고 자료]]  stm32F100XX reference_manual
 
 ### List of abbreviations for registers
 ####The following abbreviations are used in register descriptions:
