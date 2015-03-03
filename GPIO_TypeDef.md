@@ -8,3 +8,6 @@
       __IO uint32_t BRR;
       __IO uint32_t LCKR;
     } GPIO_TypeDef;
+
+[[참고자료]] 
+GPIO 
