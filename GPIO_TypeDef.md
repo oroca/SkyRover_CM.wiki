@@ -123,6 +123,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |GPIO에 High(3.3V)가 들어요면 1로 Low(GND)가 들어오면 0이 들어있다. |
 
 7.2.4 Port output data register(GPIOx_ODR) (x=A..G)
+
     * Address offset: 0x0C
     * Reset value: 0x0000 0000(출력은 모두  LOW가 기본값)
 
