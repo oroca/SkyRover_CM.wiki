@@ -25,12 +25,12 @@
             },
     #endif
 ***
-#define LED0_GPIO   GPIOB
-#define LED0_PIN    Pin_9 // PB4 (LED)
-#define LED1_GPIO   GPIOA
-#define LED1_PIN    Pin_15 // PB5 (LED)
-#define BEEP_GPIO   GPIOB
-#define BEEP_PIN    Pin_12 // PA12 (Buzzer)
+    #define LED0_GPIO   GPIOB
+    #define LED0_PIN    Pin_9 // PB4 (LED)
+    #define LED1_GPIO   GPIOA
+    #define LED1_PIN    Pin_15 // PB5 (LED)
+    #define BEEP_GPIO   GPIOB
+    #define BEEP_PIN    Pin_12 // PA12 (Buzzer)
 ***
         };
         gpio_config_t gpio;
