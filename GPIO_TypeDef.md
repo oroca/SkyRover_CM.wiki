@@ -81,6 +81,9 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 7.2.2 Port configuration register high (GPIOx_CRH) (x=A..G)
    * Address offset: 0x04
    * Reset value: 0x4444 4444(0100 0100 0100 0100 0100 0100 0100 0100) 모두 Floating input 모드로 셋팅
+
+![Port input data register](https:/DL.dropbox.com/s/97a97hla4e2qbdf/Port%20configuration%20register%20high.JPG?dl=0)
+
 |  |  |
 |------------------|------------------------------------------------------|
 |bits 31:30,27:26, |CNFy[1:0]: Port x configuration bits (y= 8 .. 15) |
@@ -103,4 +106,19 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |01: Output mode, max speed 10 MHz|
 |                  |10: Output mode, max speed 2 MHz.|
 |                  |11: Output mode, max speed 50 MHz|
+
+7.2.3 Port input data register (GPIOx_IDR) (x=A..G)
+   * Address offset: 0x08h
+   * Reset value: 0x0000 XXXX
+
+![Port input data register](https://DL.dropbox.com/s/jtf5ba1snok6b42/Port%20input%20data%20register.JPG?dl=0)
+|  |  |
+|------------------|------------------------------------------------------|
+|bits 31:16        |Reserved, must be kept at reset value |
+|Bits 15:0         |IDRy[15:0]: Port input data (y= 0 .. 15)|
+|                  |These bits are read only and can be accessed in Word mode only. |
+|                  |일기 전용 레지스터 bit 별로 읽는건 불가능하고 통째로 읽어야 한다. |
+|                  |They contain the input value of the corresponding I/O port.|
+|                  |GPIO에 High(3.3V)가 들어요면 1로 Low(GND)가 들어오면 0이 들어있다. |
+
 
