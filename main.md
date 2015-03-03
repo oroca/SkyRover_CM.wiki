@@ -4,9 +4,10 @@
     serialPort_t* loopbackPort = NULL;
 
 ***
-
 [[drv_pwm_config_t]]
+
 [[drv_adc_config_t]]
+
 [[serialPort_t*]]
 
 ***
