@@ -56,11 +56,17 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 
 |  |  |
 |------------------|:---:|
-|bits 31:30,27:26, | |
-|||
-|||
-|||
-|||
+|bits 31:30,27:26, |CNFy[1:0]: Port x configuration bits (y= 0 .. 7) |
+|22:23,19:18,15:14,|These bits are written by software to configure the corresponding I/O port|
+|11:10,7:6,3:2     |Refer to Table 16: Port bit configuration table on page 101.|
+|                  |In input mode (MODE[1:0]=00):|
+|                  |            |
+|                  |            |
+|                  |            |
+|                  |            |
+|                  |            |
+|                  |            |
+|                  |            |
 |||
 |||
 |||
