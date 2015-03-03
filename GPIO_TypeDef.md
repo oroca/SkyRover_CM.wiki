@@ -112,6 +112,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
    * Reset value: 0x0000 XXXX
 
 ![Port input data register](https://DL.dropbox.com/s/jtf5ba1snok6b42/Port%20input%20data%20register.JPG?dl=0)
+
 |  |  |
 |------------------|------------------------------------------------------|
 |bits 31:16        |Reserved, must be kept at reset value |
