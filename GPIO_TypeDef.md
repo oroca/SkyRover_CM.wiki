@@ -55,7 +55,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 ![Port configuration register low](https://DL.dropbox.com/s/3qjuhxx2dx95o71/Port%20configuretion%20register%20low.JPG?dl=0)
 
 |  |  |
-|------------------|:---:|
+|------------------|------------------------------------------------------|
 |bits 31:30,27:26, |CNFy[1:0]: Port x configuration bits (y= 0 .. 7) |
 |22:23,19:18,15:14,|These bits are written by software to configure the corresponding I/O port|
 |11:10,7:6,3:2     |Refer to Table 16: Port bit configuration table on page 101.|
