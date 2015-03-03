@@ -139,3 +139,28 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |                  |to the GPIOx_BSRR register (x = A .. E).|
 |                  |??????????????????????????????????????????????????? |
 
+7.2.5 Port bit set/reset register(GPIOx_BSRR) (x=A..G)
+   * Address offset: 0x10
+   * Reset value: 0x0000 0000 (ODR의 값을 따른다)
+
+![Port bit set_reset register](https://DL.dropbox.com/s/0zmuyarq6i6qi2h/Port%20bit%20set_reset%20register.JPG?dl=0)
+
+|  |  |
+|------------------|------------------------------------------------------|
+|bits 31:16        |BRy: Port x Reset bit y (y= 0 .. 15)|
+|                  |These bits are write-only and can be accessed in Word mode only|
+|                  |쓰기만 가능한 레지스터 bit 별로 읽는건 불가능하고 통째로 읽고 써야 한다. |
+|                  |0: No action on the corresponding ODRx bit|
+|                  | ODRx bit을 따른다.| 
+|                  |1: Reset the corresponding ODRx bit|
+|                  | ODRx bit을 리셋한다. (low로 바꾼다) |
+|                  |Note: If both BSx and BRx are set, BSx has priority.|
+|Bits 15:0         |BSy: Port x Set bit y (y= 0 .. 15)|
+|                  |These bits are write-only and can be accessed in Word mode only.  |
+|                  |쓰기만 가능한 레지스터 bit 별로 읽는건 불가능하고 통째로 읽고 써야 한다. |
+|                  |0: No action on the corresponding ODRx bit |
+|                  | ODRx bit을 따른다. |
+|                  |1: Set the corresponding ODRx bit|
+|                  | ODRx bit을 셋한다. (High로 바꾼다) |
+
+
