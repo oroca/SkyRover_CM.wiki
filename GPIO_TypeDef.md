@@ -118,8 +118,23 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |bits 31:16        |Reserved, must be kept at reset value |
 |Bits 15:0         |IDRy[15:0]: Port input data (y= 0 .. 15)|
 |                  |These bits are read only and can be accessed in Word mode only. |
-|                  |일기 전용 레지스터 bit 별로 읽는건 불가능하고 통째로 읽어야 한다. |
+|                  |읽기 전용 레지스터 bit 별로 읽는건 불가능하고 통째로 읽어야 한다. |
 |                  |They contain the input value of the corresponding I/O port.|
 |                  |GPIO에 High(3.3V)가 들어요면 1로 Low(GND)가 들어오면 0이 들어있다. |
 
+7.2.4 Port output data register(GPIOx_ODR) (x=A..G)
+    * Address offset: 0x0C
+    * Reset value: 0x0000 0000(출력은 모두  LOW가 기본값)
+
+![Port output data register](https://DL.dropbox.com/s/7qtfytetdi07d6z/Port%20output%20data%20register.JPG?dl=0)
+
+|  |  |
+|------------------|------------------------------------------------------|
+|bits 31:16        |Reserved, must be kept at reset value |
+|Bits 15:0         |ODRy[15:0]: Port input data (y= 0 .. 15)|
+|                  |These bits can be read and written by software and can be accessed in Word mode only. |
+|                  |읽기 쓰기 가능한 레지스터 bit 별로 읽는건 불가능하고 통째로 읽고 써야 한다. |
+|                  |Note: For atomic bit set/reset, the ODR bits can be individually set and cleared by writing to
+the GPIOx_BSRR register (x = A .. E).|
+|                  |??????????????????????????????????????????????????? |
 
