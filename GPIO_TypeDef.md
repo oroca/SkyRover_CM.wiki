@@ -134,7 +134,7 @@ Reserved (Res.) Reserved bit, must be kept at reset value.
 |Bits 15:0         |ODRy[15:0]: Port input data (y= 0 .. 15)|
 |                  |These bits can be read and written by software and can be accessed in Word mode only. |
 |                  |읽기 쓰기 가능한 레지스터 bit 별로 읽는건 불가능하고 통째로 읽고 써야 한다. |
-|                  |Note: For atomic bit set/reset, the ODR bits can be individually set and cleared by writing to
-the GPIOx_BSRR register (x = A .. E).|
+|                  |Note: For atomic bit set/reset, the ODR bits can be individually set and cleared by writing |
+|                  |to the GPIOx_BSRR register (x = A .. E).|
 |                  |??????????????????????????????????????????????????? |
 
