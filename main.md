@@ -3,9 +3,15 @@
     drv_adc_config_t adc_params;
     serialPort_t* loopbackPort = NULL;
 
+***
+
+[[drv_pwm_config_t]]
+[[drv_adc_config_t]]
+[[serialPort_t*]]
+
+***
 
     //-- 시스템 초기화 
-    //
     systemInit();
 
 
