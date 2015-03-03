@@ -5,3 +5,4 @@
         GPIO_Speed speed;
     } gpio_config_t;
 
+[[GPIO_TypeDef]] 의 Port configuration register 관련 정보? 
