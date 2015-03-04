@@ -10,7 +10,7 @@ Table 15. RCC Register map and reset values
 * Reset value: 0x0000 XX83 where X is undefined.
 * Access: no wait state, word, half-word and byte access
 
-![Clock control register](https://www.dropbox.com/s/vnjcwhe1wvhx5ns/Clock%20control%20register.JPG?dl=0)
+![Clock control register](https://dl.dropbox.com/s/vnjcwhe1wvhx5ns/Clock%20control%20register.JPG?dl=0)
 
 |  |  |
 |------------------|------------------------------------------------------|
