@@ -5,7 +5,7 @@
         __IO uint32_t RCC_CFGR_PLLMUL = RCC_CFGR_PLLMULL9;
 ***
 [[RCC 레지스터  ]]
-[[stm32f10x.h]]
+
 ***
         // First, try running off HSE
         RCC->CR |= ((uint32_t)RCC_CR_HSEON);
