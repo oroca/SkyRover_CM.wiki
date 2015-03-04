@@ -10,3 +10,53 @@ Table 15. RCC Register map and reset values
 * Reset value: 0x0000 XX83 where X is undefined.
 * Access: no wait state, word, half-word and byte access
 
+![Clock control register](https://www.dropbox.com/s/vnjcwhe1wvhx5ns/Clock%20control%20register.JPG?dl=0)
+|  |  |
+|------------------|------------------------------------------------------|
+|Bits 31:26        | Reserved, always read as 0. |
+|Bit 25            |PLLRDY: PLL clock ready flag|
+|                  |Set by hardware to indicate that the PLL is locked|
+|                  |0: PLL unlocked|
+|                  |1: PLL locked         |
+|Bit 24            |PLLON: PLL enable            |
+|                  |Set and cleared by software to enable PLL.            |
+|                  Cleared by hardware when entering Stop or Standby mode. This bit can not be reset if the|
+|                  |PLL clock is used as system clock or is selected to become the system clock.            |
+|                  |0: PLL OFF            |
+|                  |1: PLL ON            |
+|Bits 23:20        |Reserved, always read as 0.|
+|Bit 19            |CSSON: Clock security system enable|
+|                  |Set and cleared by software to enable the clock security system. When CSSON is set, the|
+|                  |clock detector is enabled by hardware when the HSE oscillator is ready, and disabled by|
+|                  |hardware if an HSE clock failure is detected.|
+|                  |0: Clock detector OFF|
+|                  |1: Clock detector ON (Clock detector ON if the HSE oscillator is ready , OFF if not).|
+|Bit 18            |HSEBYP: External high-speed clock bypass|
+|                  |Set and cleared by software to bypass the oscillator with an external clock. The external|
+|                  |clock must be enabled with the HSEON bit set, to be used by the device. The HSEBYP bit |
+|                  |can be written only if the HSE oscillator is disabled.|
+|                  |0: HSE oscillator not bypassed|
+|                  |1: HSE oscillator oscillator bypassed with external clock|
+|Bit 17            |HSERDY: External high-speed clock ready flag|
+|                  |Set by hardware to indicate that the HSE oscillator is stable. This bit needs 6 cycles of the|
+|                  |HSE oscillator clock to go to zero after HSEON is reset.|
+|                  |0: HSE oscillator not ready|
+|                  |1: HSE oscillator ready|
+|Bit 16            |HSEON: External high-speed clock enable|
+|                  |Set and cleared by software.|
+|                  |Cleared by hardware to stop the HSE oscillator when entering in Stop or Standby mode. |
+|                  |0: HSE oscillator OFF |
+|                  |1: HSE oscillator ON |
+|Bits 15:8         |HSICAL[7:0]: Internal high-speed clock calibration |
+|                  |These bits are initialized automatically at startup.  |
+|Bits 7:3          |HSITRIM[4:0]: Internal high-speed clock trimming |
+|                  |These bits provide an additional user-programmable trimming value that is added to the |
+|                  |HSICAL[7:0] bits. It can be programmed to adjust to variations in voltage and temperature  |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
+|                  |that influence the frequency of the internal HSI RC. |
