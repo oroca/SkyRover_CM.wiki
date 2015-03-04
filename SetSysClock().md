@@ -3,7 +3,9 @@
         __IO uint32_t StartUpCounter = 0, status = 0, clocksrc = SRC_NONE;
         __IO uint32_t *RCC_CRH = &GPIOC->CRH;
         __IO uint32_t RCC_CFGR_PLLMUL = RCC_CFGR_PLLMULL9;
-
+***
+[[RCC 레지스터  ]]
+***
         // First, try running off HSE
         RCC->CR |= ((uint32_t)RCC_CR_HSEON);
         RCC->APB2ENR |= RCC_CFGR_HPRE_0;
