@@ -9,6 +9,9 @@
 ***
         // First, try running off HSE
         RCC->CR |= ((uint32_t)RCC_CR_HSEON);
+***
+#define  RCC_CR_HSEON                        ((uint32_t)0x00010000)
+***
         RCC->APB2ENR |= RCC_CFGR_HPRE_0;
 
         // Wait till HSE is ready
