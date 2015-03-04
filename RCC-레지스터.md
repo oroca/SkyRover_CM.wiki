@@ -21,7 +21,7 @@ Table 15. RCC Register map and reset values
 |                  |1: PLL locked         |
 |Bit 24            |PLLON: PLL enable            |
 |                  |Set and cleared by software to enable PLL.            |
-|                  Cleared by hardware when entering Stop or Standby mode. This bit can not be reset if the|
+|                  |Cleared by hardware when entering Stop or Standby mode. This bit can not be reset if the|
 |                  |PLL clock is used as system clock or is selected to become the system clock.            |
 |                  |0: PLL OFF            |
 |                  |1: PLL ON            |
