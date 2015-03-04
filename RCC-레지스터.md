@@ -11,6 +11,7 @@ Table 15. RCC Register map and reset values
 * Access: no wait state, word, half-word and byte access
 
 ![Clock control register](https://www.dropbox.com/s/vnjcwhe1wvhx5ns/Clock%20control%20register.JPG?dl=0)
+
 |  |  |
 |------------------|------------------------------------------------------|
 |Bits 31:26        | Reserved, always read as 0. |
