@@ -17,12 +17,14 @@ Table 15. RCC Register map and reset values
 |Bits 31:26  | Reserved, always read as 0. |
 |Bit 25      |PLLRDY: PLL clock ready flag|
 |            |Set by hardware to indicate that the PLL is locked|
+|            |PLL Clock 사용 준비가 않되었을 경우 0, 사용 준비 완료일 경우 1의 값을 가진다.|
 |                  |0: PLL unlocked|
 |                  |1: PLL locked         |
 |Bit 24            |PLLON: PLL enable            |
 |                  |Set and cleared by software to enable PLL.            |
 |                  |Cleared by hardware when entering Stop or Standby mode. This bit can not be reset if the|
 |                  |PLL clock is used as system clock or is selected to become the system clock.            |
+|                  |이비트가 0이면 PLL 비활성화 1이면 활성화된다. |
 |                  |0: PLL OFF            |
 |                  |1: PLL ON            |
 |Bits 23:20        |Reserved, always read as 0.|
