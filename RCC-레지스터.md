@@ -1,3 +1,5 @@
+[[Nucleo+Emblocks]6. FW 작성 - 1. 시스템 클럭 설정 [출처] [Nucleo+Emblocks]6. FW 작성 - 1. 시스템 클럭 설정 (오픈소스 소프트웨어 & 하드웨어: 로봇 기술 공유 카페 (오로카)) |작성자 GroundZero]( http://cafe.naver.com/openrt/8840)
+
 Table 15. RCC Register map and reset values
 ![RCC Register map and reset values](https://DL.dropbox.com/s/vxlljapci57ta4j/RCC%20Register%20map%20and%20reset%20values.JPG?dl=0)
 
